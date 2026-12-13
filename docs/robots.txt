@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://rcsi.mk/sitemap.xml
+
+Sitemap: https://jordantodorovski1.github.io/rcsi/sitemap.xml

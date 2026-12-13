@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "settings": {
+    "layout": { "contentSize": "780px", "wideSize": "1240px" },
+    "blocks": { "core/image": { "lightbox": { "enabled": true, "allowEditing": true } } }
+  }
+}
