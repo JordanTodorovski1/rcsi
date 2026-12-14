@@ -27,13 +27,13 @@ Text Domain: rotary-academia
 .card:hover .card-label {padding-left:14px}
 
 /* Homepage Gallery Feature */
-.gallery-feature-link {display:block;border-radius:4px;overflow:hidden;box-shadow:0 24px 48px -28px rgba(16,55,82,.42);border:1px solid var(--line);background:white}
+.gallery-feature-link {display:block;border-radius:10px;overflow:hidden;box-shadow:0 24px 48px -28px rgba(16,55,82,.35);border:0;background:white}
 .gallery-feature-img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;transition:transform .7s var(--ease-out)}
 .gallery-feature-link:hover .gallery-feature-img {transform:scale(1.03)}
 
 /* Header & footer logos */
-.brand img {width:216px;height:auto;max-height:66px;object-fit:contain;background:transparent}
-.footer-brand img {background:transparent;border-radius:0;padding:0;width:216px;height:auto}
+.brand img {width:256px;height:auto;max-height:74px;object-fit:contain;background:transparent}
+.footer-brand img {background:transparent;border-radius:0;padding:0;width:256px;height:auto}
 .footer-bottom {padding-right:76px}
 
 /* Meeting strip & nav */
@@ -48,8 +48,8 @@ Text Domain: rotary-academia
 
 /* Gallery archive cards & article lightbox thumbnails */
 .gallery.gallery-archive {align-items:stretch;gap:24px}
-.gallery.gallery-archive .gallery-photo {display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
-.gallery.gallery-archive .gallery-photo:hover {transform:translateY(-4px);box-shadow:0 18px 34px -22px rgba(16,55,82,.45)}
+.gallery.gallery-archive .gallery-photo {display:flex;flex-direction:column;background:var(--paper);border:0;border-radius:10px;box-shadow:0 4px 20px -8px rgba(16,55,82,.12);overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s var(--ease)}
+.gallery.gallery-archive .gallery-photo:hover {transform:translateY(-3px);background:white;box-shadow:0 18px 34px -20px rgba(16,55,82,.24)}
 .gallery.gallery-archive .gallery-photo img {display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;margin:0}
 .gallery.gallery-archive .gallery-photo span {display:block;padding:14px 16px;font-weight:600;font-size:13px;line-height:1.45;color:var(--ink)}
 .gallery a.gallery-photo[data-gallery] {position:relative;display:block;overflow:hidden;aspect-ratio:4/3;background:var(--paper)}
@@ -72,39 +72,39 @@ Text Domain: rotary-academia
 .about-lead-prose {max-width:none}
 .about-lead-prose h2 {font-size:clamp(28px,2.8vw,38px);margin:0 0 22px}
 .about-lead-prose .eyebrow {margin-bottom:14px}
-.about-lead-figure {margin:0;border:1px solid var(--line);background:var(--paper);padding:10px}
-.about-lead-img {width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;margin:0}
-.about-lead-figure figcaption {padding:12px 6px 4px;font-size:12px;color:var(--muted);line-height:1.45}
+.about-lead-figure {margin:0;border:0;background:transparent;padding:0}
+.about-lead-img {width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;margin:0;border-radius:10px;box-shadow:0 22px 44px -26px rgba(16,55,82,.3)}
+.about-lead-figure figcaption {padding:12px 4px 0;font-size:12px;color:var(--muted);line-height:1.45}
 
 .about-block-head {margin-bottom:28px}
 .about-block-head h2 {font-size:clamp(26px,2.5vw,34px);margin:0}
 .pillars-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.pillar-card {background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);padding:28px;display:flex;flex-direction:column;gap:10px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.pillar-card:hover {transform:translateY(-3px);box-shadow:0 18px 36px -26px rgba(16,55,82,.35)}
+.pillar-card {background:var(--paper);border:0;border-radius:10px;padding:30px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 12px rgba(16,55,82,.035);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease)}
+.pillar-card:hover {transform:translateY(-2px);background:white;box-shadow:0 18px 38px -18px rgba(16,55,82,.16)}
 .pillar-num {font-size:10px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--blue)}
 .pillar-card h3 {font-size:21px;margin:0;color:var(--navy)}
 .pillar-card p {font-size:14px;line-height:1.75;color:var(--muted);margin:0}
 
-.four-way-section {background:linear-gradient(135deg,#091e30 0%,#103752 100%);color:white;padding:44px;border-radius:4px}
+.four-way-section {background:linear-gradient(135deg,#091e30 0%,#103752 100%);color:white;padding:44px;border-radius:10px}
 .four-way-section .eyebrow {color:var(--gold);margin-bottom:10px}
 .four-way-section h2 {color:white;font-size:clamp(24px,2.4vw,32px);margin:0 0 28px}
 .four-way-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.four-way-card {border-top:2px solid rgba(238,188,68,.55);padding-top:16px}
+.four-way-card {border-top:1px solid rgba(238,188,68,.35);padding-top:16px}
 .four-way-card span {display:block;font-size:11px;font-weight:800;letter-spacing:1.4px;color:var(--gold);margin-bottom:8px}
 .four-way-card strong {display:block;font-family:var(--serif);font-size:17px;line-height:1.4;font-weight:400;color:white}
 
-.about-facts-wrap {background:var(--paper);border:1px solid var(--line);padding:34px 38px}
+.about-facts-wrap {background:var(--paper);border:0;border-radius:10px;padding:36px 40px}
 .about-facts-wrap h2 {font-size:26px;margin:0 0 20px}
 .about-facts-table {width:100%;border-collapse:collapse;margin:0}
-.about-facts-table th,.about-facts-table td {padding:14px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;vertical-align:top}
+.about-facts-table th,.about-facts-table td {padding:14px 12px;border-bottom:1px solid rgba(16,55,82,.08);text-align:left;font-size:14px;vertical-align:top}
 .about-facts-table tr:last-child th,.about-facts-table tr:last-child td {border-bottom:0}
 .about-facts-table th {width:34%;color:var(--navy);font-weight:700}
 .about-facts-table td {color:var(--ink)}
 
 /* Committees & Members Cards */
 .committees-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
-.committee-card {background:white;border:1px solid var(--line);border-top:3px solid var(--gold);padding:28px 30px;display:flex;flex-direction:column;gap:12px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.committee-card:hover {transform:translateY(-3px);box-shadow:0 20px 38px -28px rgba(16,55,82,.35)}
+.committee-card {background:var(--paper);border:0;border-radius:10px;padding:28px 30px;display:flex;flex-direction:column;gap:12px;box-shadow:0 2px 12px rgba(16,55,82,.035);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease)}
+.committee-card:hover {transform:translateY(-2px);background:white;box-shadow:0 18px 40px -20px rgba(16,55,82,.16)}
 .committee-card .eyebrow {margin-bottom:0;color:var(--blue)}
 .committee-card h2 {font-size:24px;margin:0;color:var(--navy)}
 .committee-card p {font-size:14px;line-height:1.75;color:var(--muted);margin:0}
@@ -112,8 +112,8 @@ Text Domain: rotary-academia
 .committee-list li + li {margin-top:4px}
 
 .member-grid {gap:24px}
-.member-card {background:white;border:1px solid var(--line);border-top:3px solid var(--blue);padding:26px;display:flex;flex-direction:column;gap:8px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.member-card:hover {box-shadow:0 20px 38px -28px rgba(16,55,82,.35)}
+.member-card {background:var(--paper);border:0;border-radius:10px;padding:26px 28px;display:flex;flex-direction:column;gap:8px;box-shadow:0 2px 12px rgba(16,55,82,.035);transition:transform .3s var(--ease),box-shadow .3s var(--ease),background .3s var(--ease)}
+.member-card:hover {transform:translateY(-2px);background:white;box-shadow:0 18px 38px -20px rgba(16,55,82,.15)}
 .member-card h3 {font-size:21px;margin:0;color:var(--navy)}
 .member-role {font-size:11px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;color:var(--blue);margin:0}
 .member-card p {font-size:13.5px;line-height:1.7;color:var(--muted);margin:0}
@@ -121,15 +121,16 @@ Text Domain: rotary-academia
 
 /* Executive Contact Page */
 .contact-overview {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-bottom:48px}
-.contact-info-card {background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--blue);padding:24px;display:flex;flex-direction:column;gap:8px}
-.contact-icon {width:38px;height:38px;border-radius:50%;background:white;border:1px solid var(--line);color:var(--blue);display:inline-flex;align-items:center;justify-content:center;margin-bottom:4px}
+.contact-info-card {background:var(--paper);border:0;border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:8px;box-shadow:0 2px 10px rgba(16,55,82,.035);transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s var(--ease)}
+.contact-info-card:hover {transform:translateY(-2px);background:white;box-shadow:0 16px 36px -18px rgba(16,55,82,.15)}
+.contact-icon {width:40px;height:40px;border-radius:10px;background:rgba(0,92,169,.08);border:0;color:var(--blue);display:inline-flex;align-items:center;justify-content:center;margin-bottom:4px}
 .contact-icon svg {width:18px;height:18px}
 .contact-info-card strong {font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--navy)}
 .contact-info-card p {font-size:13.5px;line-height:1.65;color:var(--muted);margin:0}
 .contact-info-card p a {color:var(--blue);font-weight:600;word-break:break-word}
 .contact-inline-link {margin-top:auto;padding-top:8px;font-size:12px;font-weight:800;color:var(--blue);display:inline-block}
-.copy-email-btn {align-self:flex-start;margin-top:4px;background:white;border:1px solid var(--line);padding:6px 12px;font-size:11px;font-weight:700;color:var(--navy)}
-.copy-email-btn:hover {border-color:var(--blue);color:var(--blue)}
+.copy-email-btn {align-self:flex-start;margin-top:4px;background:white;border:0;border-radius:6px;box-shadow:0 1px 4px rgba(16,55,82,.09);padding:7px 14px;font-size:11px;font-weight:700;color:var(--navy)}
+.copy-email-btn:hover {background:var(--navy);color:white}
 .copy-email-status {font-size:11px;font-weight:700;color:var(--blue)}
 .contact-social {display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:auto;padding-top:8px}
 .contact-social a {font-size:12px;font-weight:700;color:var(--blue)}
@@ -138,29 +139,31 @@ Text Domain: rotary-academia
 .contact-left-col {display:grid;gap:28px}
 .contact-intro-block h2 {font-size:clamp(26px,2.5vw,34px);margin:0 0 14px}
 .contact-intro-block .eyebrow {margin-bottom:10px}
-.contact-map-card {border:1px solid var(--line);background:white;overflow:hidden;box-shadow:0 20px 44px -32px rgba(16,55,82,.35)}
+.contact-map-card {border:0;border-radius:10px;background:white;overflow:hidden;box-shadow:0 20px 50px -24px rgba(16,55,82,.22)}
 .contact-map-visual {position:relative;display:block;overflow:hidden;background:#e8eef2;aspect-ratio:2/1}
 .contact-map-visual img {display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
 .contact-map-visual:hover img {transform:scale(1.025)}
-.contact-map-badge {position:absolute;right:12px;bottom:12px;padding:6px 12px;background:rgba(16,55,82,.92);color:white;font-size:11px;font-weight:600;letter-spacing:.02em;border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(4px)}
+.contact-map-badge {position:absolute;right:12px;bottom:12px;padding:6px 12px;background:rgba(16,55,82,.92);color:white;font-size:11px;font-weight:600;letter-spacing:.02em;border:0;border-radius:6px;backdrop-filter:blur(4px)}
 .contact-map-bar {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 20px;background:var(--navy);color:white}
 .contact-map-bar strong {display:block;font-size:13px;font-weight:700}
 .contact-map-bar span {display:block;font-size:11px;color:#c9d7e2}
 .contact-map-bar .text-link {color:var(--gold);border-color:rgba(238,188,68,.55);white-space:nowrap}
 
-.contact-form-elevated {background:white;border:1px solid var(--line);border-top:3px solid var(--gold);box-shadow:0 24px 52px -34px rgba(16,55,82,.28);padding:36px}
+.contact-form-elevated {background:white;border:0;border-radius:10px;box-shadow:0 24px 60px -26px rgba(16,55,82,.16),0 1px 4px rgba(16,55,82,.05);padding:38px}
 .contact-form-elevated .eyebrow {margin-bottom:10px}
 .contact-form-elevated h3 {font-size:26px;margin:0 0 8px}
-.contact-form-elevated input,.contact-form-elevated textarea {font-size:14px;font-weight:400;color:var(--ink)}
+.contact-form-elevated input,.contact-form-elevated textarea {font-size:14px;font-weight:400;color:var(--ink);border-radius:6px;border:1px solid rgba(16,55,82,.12);background:#f8fafb}
+.contact-form-elevated input:focus,.contact-form-elevated textarea:focus {background:white}
 .contact-form-elevated input::placeholder,.contact-form-elevated textarea::placeholder {color:#8c9aa4}
+.contact-form-elevated .button {border-radius:6px}
 .topic-fieldset {border:0;padding:0;margin:0 0 20px;min-width:0}
 .topic-fieldset legend {display:block;font-size:11px;font-weight:700;margin-bottom:9px;padding:0;color:var(--ink)}
 .topic-options {display:flex;flex-wrap:wrap;gap:8px}
 .contact-form .topic-option {position:relative;display:inline-flex;margin:0;font-size:12.5px;font-weight:600}
 .contact-form .topic-option input {position:absolute;opacity:0;width:1px;height:1px;margin:0;padding:0;pointer-events:none}
-.topic-option span {display:inline-flex;align-items:center;padding:9px 14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;line-height:1.3;transition:background .2s,border-color .2s,color .2s}
-.topic-option:hover span {border-color:var(--blue);color:var(--navy);background:white}
-.topic-option input:checked+span {background:var(--navy);border-color:var(--navy);color:white;box-shadow:inset 0 -2px 0 var(--gold)}
+.topic-option span {display:inline-flex;align-items:center;padding:9px 15px;border:0;border-radius:6px;background:#f2f5f7;color:var(--ink);cursor:pointer;line-height:1.3;transition:background .2s,color .2s,box-shadow .2s}
+.topic-option:hover span {background:#e6ecf0;color:var(--navy)}
+.topic-option input:checked+span {background:var(--navy);color:white;box-shadow:0 6px 14px -6px rgba(16,55,82,.45)}
 .topic-option input:focus-visible+span {outline:2px solid var(--gold);outline-offset:2px}
 
 /* Donation & Helpers */
@@ -176,8 +179,6 @@ Text Domain: rotary-academia
 .pagination {margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap}
 .archive-controls {display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
 .brand .club-wordmark {text-align:left}
-.brand img {width:256px;height:auto;max-height:74px}
-.footer-brand img {width:256px;height:auto}
 @media(min-width:901px){.site-header.scrolled .brand img{width:242px;height:auto}}
 .prose + .member-grid,.prose + .timeline,.prose + .committees-grid,.prose + .about-content {margin-top:2.2rem}
 
